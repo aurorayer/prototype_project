@@ -1,4 +1,3 @@
-```python
 from datetime import datetime, timedelta
 import html
 import streamlit as st
@@ -648,4 +647,3 @@ with detail_col:
         )
     else:
         st.info("왼쪽 목록에서 게시물을 선택하면 상세 내용이 표시됩니다.")
-```
